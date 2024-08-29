@@ -1,4 +1,4 @@
-# Material-SearchTransition
+# erlanghub
 
 This is a sample project showcasing how a transition to Search can be achieved similar to how it can be found in the [Android stock Dialer app](https://play.google.com/store/apps/details?id=com.google.android.dialer).
 
@@ -11,11 +11,11 @@ The demo is using the [`Transition` API](https://developer.android.com/reference
 
 ### How it looks like
 
-![Transition to Search](https://github.com/alexstyl/Material-SearchTransition/blob/art/transition-to-search.gif?raw=true)
+![Transition to Search](https://github.com/alexstyl/erlanghub/blob/art/transition-to-search.gif?raw=true)
 
 ### Jump straight to code
 
-To get started, have a look at the  [MainActivity](https://github.com/alexstyl/Material-SearchTransition/blob/master/app/src/main/java/com/alexstyl/searchtransition/mainscreen/MainActivity.java#L30) class. Enjoy! 
+To get started, have a look at the  [MainActivity](https://github.com/alexstyl/erlanghub/blob/master/app/src/main/java/com/alexstyl/searchtransition/mainscreen/MainActivity.java#L30) class. Enjoy! 
 
 
 
