@@ -1,4 +1,4 @@
-# derekmurawsky
+# arduino
 
 This is a sample project showcasing how a transition to Search can be achieved similar to how it can be found in the [Android stock Dialer app](https://play.google.com/store/apps/details?id=com.google.android.dialer).
 
